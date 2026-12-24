@@ -1,0 +1,12 @@
+Package: lmaudio
+Version: 1.0.0
+Architecture: all
+Maintainer: Jaime Manuel Polo Esteve <jmpolo@upv.es>
+Depends: bash, mate-polkit, xterm, sudo, linux-cpupower, grub-common, bc, alsa-tools, alsa-utils,firmware-linux, firmware-sof-signed, firmware-misc-nonfree, libasound2-plugins, qasmixer, zenity, rtirq-init, qjackctl, a2jmidid, aj-snapshot, jalv, lilv-utils, ffado-dbus-server, ffado-mixer-qt4, ffado-tools, pulseaudio, pulseaudio-utils, pavucontrol, pipewire, pipewire-pulse, pipewire-bin, pipewire-jack, qpwgraph, python3-tk, python3-pulsectl, python3-alsaaudio, jack-mixer, raysession
+Filename: pool/main/lmaudio_1.0.0_all.deb
+Size: 55884
+MD5sum: ebc7e081b2b4eb570d6453d7d910ac52
+SHA1: a74377a92ff141ce0f376d75c19b00c9bd86f6d7
+SHA256: 7eb632f8e607fd6432ffcf5439bad646ed77107aba8f2b3e08a47b8e5f6a478e
+Description: lmaudio utils
+
