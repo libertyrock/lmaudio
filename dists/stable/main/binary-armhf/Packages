@@ -1,0 +1,72 @@
+Package: lmaudio
+Version: 1.0.0
+Architecture: all
+Maintainer: Jaime Manuel Polo Esteve <jmpolo@upv.es>
+Depends: bash, mate-polkit, xterm, sudo, linux-cpupower, grub-common, bc, alsa-tools, alsa-utils,firmware-linux, firmware-sof-signed, firmware-misc-nonfree, libasound2-plugins, qasmixer, zenity, rtirq-init, qjackctl, a2jmidid, aj-snapshot, jalv, lilv-utils, ffado-dbus-server, ffado-mixer-qt4, ffado-tools, pulseaudio, pulseaudio-utils, pavucontrol, pipewire, pipewire-pulse, pipewire-bin, pipewire-jack, qpwgraph, python3-tk, python3-pulsectl, python3-alsaaudio, jack-mixer, raysession
+Filename: pool/main/lmaudio_1.0.0_all.deb
+Size: 55888
+MD5sum: f9e1dad743b7502473490a96275a9af1
+SHA1: c470e4690237d1d1fd1523c6af88c0527e2b1812
+SHA256: 6d7452e05fc1c476675d9650f7a5a394bfc42a60c5b9750ba9f8981e85148387
+Description: lmaudio utils
+
+Package: lmaudio
+Version: 1.0.1
+Architecture: all
+Maintainer: Jaime Manuel Polo Esteve <jmpolo@upv.es>
+Depends: bash, mate-polkit, xterm, sudo, linux-cpupower, grub-common, bc, alsa-tools, alsa-utils,firmware-linux, firmware-sof-signed, firmware-misc-nonfree, libasound2-plugins, qasmixer, zenity, rtirq-init, qjackctl, a2jmidid, aj-snapshot, jalv, lilv-utils, ffado-dbus-server, ffado-mixer-qt4, ffado-tools, pulseaudio, pulseaudio-utils, pavucontrol, pipewire, pipewire-pulse, pipewire-bin, pipewire-jack, qpwgraph, python3-tk, python3-pulsectl, python3-alsaaudio, jack-mixer, raysession
+Filename: pool/main/lmaudio_1.0.1_all.deb
+Size: 55804
+MD5sum: fcb6fd6349980a0182949b0991c1bb24
+SHA1: 36ceb7fe920a766683c362a6813305ef36355c84
+SHA256: dd9557ddb780a5ad6e37c3c734b0ccd25efde4b93a0cc5cbf9cea83a5e928d2b
+Description: lmaudio utils
+
+Package: lmaudio
+Version: 1.0.2
+Architecture: all
+Maintainer: Jaime Manuel Polo Esteve <jmpolo@upv.es>
+Depends: bash, mate-polkit, xterm, sudo, linux-cpupower, grub-common, bc, alsa-tools, alsa-utils,firmware-linux, firmware-sof-signed, firmware-misc-nonfree, libasound2-plugins, qasmixer, zenity, rtirq-init, qjackctl, a2jmidid, aj-snapshot, jalv, lilv-utils, ffado-dbus-server, ffado-mixer-qt4, ffado-tools, pulseaudio, pulseaudio-utils, pavucontrol, pipewire, pipewire-pulse, pipewire-bin, pipewire-jack, qpwgraph, python3-tk, python3-pulsectl, python3-alsaaudio, jack-mixer, raysession
+Filename: pool/main/lmaudio_1.0.2_all.deb
+Size: 55828
+MD5sum: 7426a41b8c7dc5cf9e6586fba93f00a2
+SHA1: 8cadd4a3bc17baa9f29a6f00c1114f45c065a487
+SHA256: a6b9e88ab35f69dd776256b3247844993e942a0f70e7ac140e778ae49d734da6
+Description: lmaudio utils
+
+Package: lmaudio
+Version: 1.0.3
+Architecture: all
+Maintainer: Jaime Manuel Polo Esteve <jmpolo@upv.es>
+Depends: bash, mate-polkit, xterm, sudo, linux-cpupower, grub-common, bc, alsa-tools, alsa-utils,firmware-linux, firmware-sof-signed, firmware-misc-nonfree, libasound2-plugins, qasmixer, zenity, rtirq-init, qjackctl, a2jmidid, aj-snapshot, jalv, lilv-utils, ffado-dbus-server, ffado-mixer-qt4, ffado-tools, pulseaudio, pulseaudio-utils, pavucontrol, pipewire, pipewire-pulse, pipewire-bin, pipewire-jack, qpwgraph, python3-tk, python3-pulsectl, python3-alsaaudio, jack-mixer, raysession
+Filename: pool/main/lmaudio_1.0.3_all.deb
+Size: 55856
+MD5sum: 3fa124218d17935ace9d3180f869fede
+SHA1: b8a72b88caaa05c1c17d42742cfdb32e12ea0732
+SHA256: 97e20b775e39a5657736542b16d9795ba71cfe6046a531f03e1c14de1cc54f48
+Description: lmaudio utils
+
+Package: lmaudio
+Version: 1.0.4
+Architecture: all
+Maintainer: Jaime Manuel Polo Esteve <jmpolo@upv.es>
+Depends: bash, mate-polkit, xterm, sudo, linux-cpupower, grub-common, bc, alsa-tools, alsa-utils,firmware-linux, firmware-sof-signed, firmware-misc-nonfree, libasound2-plugins, qasmixer, zenity, rtirq-init, qjackctl, a2jmidid, aj-snapshot, jalv, lilv-utils, ffado-dbus-server, ffado-mixer-qt4, ffado-tools, pulseaudio, pulseaudio-utils, pavucontrol, pipewire, pipewire-pulse, pipewire-bin, pipewire-jack, qpwgraph, python3-tk, python3-pulsectl, python3-alsaaudio, jack-mixer, raysession
+Filename: pool/main/lmaudio_1.0.4_all.deb
+Size: 55868
+MD5sum: b4e1023f7c38bfbeee99dc7182b4941d
+SHA1: aae7c29eaa31c9c08492dc89934428bc2e34dbfa
+SHA256: add37a62df2e669193f762718b836d02b207652e346948eeb98e7db5aee8fd71
+Description: lmaudio utils
+
+Package: lmaudio
+Version: 1.0.5
+Architecture: all
+Maintainer: Jaime Manuel Polo Esteve <jmpolo@upv.es>
+Depends: bash, mate-polkit, xterm, sudo, linux-cpupower, grub-common, bc, alsa-tools, alsa-utils,firmware-linux, firmware-sof-signed, firmware-misc-nonfree, libasound2-plugins, qasmixer, zenity, rtirq-init, qjackctl, a2jmidid, aj-snapshot, jalv, lilv-utils, ffado-dbus-server, ffado-mixer-qt4, ffado-tools, pulseaudio, pulseaudio-utils, pavucontrol, pipewire, pipewire-pulse, pipewire-bin, pipewire-jack, qpwgraph, python3-tk, python3-pulsectl, python3-alsaaudio, jack-mixer, raysession
+Filename: pool/main/lmaudio_1.0.5_all.deb
+Size: 55872
+MD5sum: 86f98301eafdbdf9b7d5754c65fa1001
+SHA1: c71748ae40e151f5af5ab084f14e0ec76ef90cd3
+SHA256: 368fc81dab4eada347c60cccbf22f1bc8e87ad1d2631aec964aa456f1bed2acd
+Description: lmaudio utils
+
